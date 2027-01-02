@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:46:28.344488Z",
+  "generated_at": "2027-01-02T02:42:54.934993Z",
   "universe": [
     {
       "price": 337.33,
@@ -17,7 +17,7 @@
         "confidence": 0.35,
         "score": -0.05,
         "suggested_weight": 0.05,
-        "summary": "The technical analyst flags a sell signal, while both the fundamentals and sentiment analysts recommend buying, creating a mixed outlook. Risk metrics remain comfortably within limits (vol\u202f24.6%, maxDD\u202f\u201113.8%, VaR95\u202f\u20112.11%). Given the divergent views and acceptable risk profile, we will maintain a HOLD position.",
+        "summary": "The technical analyst flags downside pressure, while both fundamentals and sentiment analysts remain bullish, creating a mixed signal environment. Risk metrics\u201424.6% volatility, -13.8% maximum drawdown, and a 95% VaR of -2.11%\u2014are comfortably within our established limits. Given the divergent views and acceptable risk profile, we will maintain a HOLD position on the asset.",
         "llm": true
       }
     },
@@ -34,10 +34,10 @@
       "ticker": "MSFT",
       "agents": {
         "decision": "HOLD",
-        "confidence": 0.35,
-        "score": -0.05,
-        "suggested_weight": 0.025,
-        "summary": "The technical analyst\u2019s bearish signal is offset by bullish fundamentals and sentiment, creating a mixed outlook for the position. However, risk metrics\u201437% volatility, a 34.5% maximum drawdown, and a 3.17% VaR at 95% confidence\u2014indicate heightened downside risk, prompting a mandatory halving of exposure after the recent 34% drawdown. Accordingly, the committee recommends maintaining the position (HOLD) at reduced size until risk conditions improve.",
+        "confidence": 0.474,
+        "score": -0.174,
+        "suggested_weight": 0.087,
+        "summary": "The technical analyst recommends a sell, the fundamentals analyst a buy, and sentiment remains neutral, reflecting mixed signals on the security. Risk metrics show elevated volatility (37\u202f%), a severe max drawdown of \u201334.5\u202f% and a VaR95 of \u20133.17\u202f%, prompting a mandatory halving of exposure after the recent 34\u202f% drawdown. Accordingly, the committee will HOLD the position while reducing its size by 50\u202f% to manage downside risk.",
         "llm": true
       }
     },
@@ -53,11 +53,11 @@
       "low_52w": 119.22,
       "ticker": "NVDA",
       "agents": {
-        "decision": "HOLD",
-        "confidence": 0.474,
-        "score": -0.174,
-        "suggested_weight": 0.05,
-        "summary": "The technical analyst\u2019s bearish signal is offset by a bullish fundamentals view and a neutral sentiment outlook, leaving the overall directional bias ambiguous. Risk metrics flag excessive volatility (69%\u202f>\u202f40%) requiring a 0.58 scaling factor and a severe 50% drawdown that mandates halving the current exposure. Accordingly, the committee recommends maintaining the position (HOLD) while reducing size to meet the risk\u2011adjusted limits.",
+        "decision": "SELL",
+        "confidence": 0.597,
+        "score": -0.297,
+        "suggested_weight": 0.086,
+        "summary": "The technical and sentiment analyses both signal a SELL, while the fundamentals view remains a BUY, leaving the consensus weighted toward a negative outlook. Risk metrics show volatility at 69% (exceeding the 40% cap, requiring a 0.58 scaling) and a deep drawdown of \u201350%, prompting a 50% reduction in exposure. Accordingly, the committee recommends selling the position and trimming exposure to align with risk limits.",
         "llm": true
       }
     },
@@ -73,11 +73,11 @@
       "low_52w": 262.57,
       "ticker": "GOOGL",
       "agents": {
-        "decision": "SELL",
-        "confidence": 0.597,
-        "score": -0.297,
-        "suggested_weight": 0.149,
-        "summary": "Analyst consensus is mixed, with technical and sentiment teams recommending a SELL while fundamentals suggest a BUY, resulting in a net sell bias. Risk metrics show elevated volatility (39\u202f%), a maximum drawdown of \u201334.7\u202f% and a 95\u202f% VaR of \u20133.31\u202f%, triggering the policy to halve exposure after a 35\u202f% drawdown. Accordingly, we will reduce the position by 50\u202f% and execute a sell order to mitigate further downside risk.",
+        "decision": "HOLD",
+        "confidence": 0.35,
+        "score": -0.05,
+        "suggested_weight": 0.025,
+        "summary": "Analysts are split: the technical analyst recommends a sell, while both fundamentals and sentiment analysts are bullish. Risk metrics show elevated volatility (39\u202f%), a recent deep drawdown of 35\u202f% and a VaR95 of \u20133.31\u202f%, leading us to halve exposure. Consequently, we maintain a HOLD stance on the position.",
         "llm": true
       }
     },
@@ -97,7 +97,7 @@
         "confidence": 0.95,
         "score": 0.844,
         "suggested_weight": 0.25,
-        "summary": "All three analysts\u2014technical, fundamentals, and sentiment\u2014recommend a BUY, indicating strong alignment across methodologies. The risk profile remains comfortably within our thresholds (volatility 39.1%, max drawdown -21.7%, VaR95 -3.24%). Accordingly, we approve a BUY position for the portfolio.",
+        "summary": "All three analysts\u2014technical, fundamentals, and sentiment\u2014recommend a BUY. Risk metrics are comfortably within limits (volatility\u202f39.1%, max\u202fDD\u202f\u201121.7%, VaR95\u202f\u20113.24%). Accordingly, we approve a BUY position for the portfolio.",
         "llm": true
       }
     },
@@ -110,14 +110,14 @@
       "ma50": 648.8194,
       "ann_vol": 0.4247,
       "high_52w": 776.9961,
-      "low_52w": 524.4181,
+      "low_52w": 524.4182,
       "ticker": "META",
       "agents": {
         "decision": "BUY",
         "confidence": 0.95,
         "score": 0.844,
         "suggested_weight": 0.25,
-        "summary": "All three analysts (technical, fundamentals, sentiment) recommend a BUY, supporting a bullish stance on the security. However, the portfolio\u2019s volatility (44\u202f%) exceeds the 40\u202f% cap, prompting a 0.90 scaling factor, and the recent 33\u202f% drawdown forces us to halve the position size. After applying the risk adjustments, the net recommendation remains BUY with a reduced exposure to align with risk limits.",
+        "summary": "All three analysts (technical, fundamentals, sentiment) recommend a BUY, supporting a strong upside thesis. However, the portfolio\u2019s volatility (44\u202f%) exceeds the 40\u202f% cap, prompting a 0.90 scaling factor, and the recent 33\u202f% drawdown forces us to halve exposure to mitigate further downside risk. After applying the risk adjustments, the net position remains a BUY.",
         "llm": true
       }
     },
@@ -137,7 +137,7 @@
         "confidence": 0.424,
         "score": 0.124,
         "suggested_weight": 0.047,
-        "summary": "The technical and fundamentals teams both recommend HOLD, while sentiment leans BUY, leaving the overall view neutral. Risk metrics flag elevated volatility (52.7%\u202f>\u202f40%) and a severe drawdown (-39.1%), prompting a 0.76 volatility scaling and a 50% reduction in exposure. Accordingly, we maintain a HOLD position pending improved risk conditions.",
+        "summary": "The technical and fundamentals teams both recommend a HOLD, while sentiment leans BUY, leaving the overall view neutral. Risk metrics flag excessive volatility (52.7%\u202f>\u202f40%) and a severe drawdown (-39.1%), prompting a 0.76 volatility scaling and a 50% reduction in exposure. Accordingly, the committee will maintain the current position without additional allocation.",
         "llm": true
       }
     },
@@ -157,7 +157,7 @@
         "confidence": 0.35,
         "score": -0.05,
         "suggested_weight": 0.05,
-        "summary": "Technical analyst signals a SELL, while both fundamentals and sentiment analysts recommend BUY. Risk metrics remain within limits (vol\u202f17.8%, maxDD\u202f\u201111.6%, VaR95\u202f\u20111.53%). Given the mixed views and acceptable risk profile, we maintain a HOLD position.",
+        "summary": "Technical analyst signals a SELL, while fundamentals and sentiment analysts both recommend BUY. Risk metrics remain within limits (vol\u202f17.8%, maxDD\u202f\u201111.6%, VaR95\u202f\u20111.53%). Given the mixed directional views and acceptable risk profile, we will HOLD the position.",
         "llm": true
       }
     },
@@ -170,54 +170,54 @@
       "ma50": 668.0992,
       "ann_vol": 0.3417,
       "high_52w": 758.3365,
-      "low_52w": 556.1162,
+      "low_52w": 556.1161,
       "ticker": "QQQ",
       "agents": {
         "decision": "HOLD",
         "confidence": 0.35,
         "score": -0.05,
         "suggested_weight": 0.05,
-        "summary": "The technical analyst flags downside risk, while both the fundamentals and sentiment analysts see upside potential, creating a split view on the security. Risk metrics\u2014volatility at 27.5%, maximum drawdown at \u201319.9%, and VaR95 at \u20132.09%\u2014remain comfortably within our established limits. Given the balanced signals and acceptable risk profile, we will maintain a HOLD position pending further market clarification.",
+        "summary": "The technical analyst\u2019s bearish signal is offset by bullish fundamentals and sentiment, creating a mixed outlook for the position. Risk metrics remain comfortably within limits (vol\u202f27.5%, max\u202fDD\u202f\u201119.9%, VaR95\u202f\u20112.09%), supporting a neutral stance. Accordingly, we will HOLD the position while monitoring for any shift in technical momentum.",
         "llm": true
       }
     },
     {
-      "price": 49245.3789,
-      "ret_1d": -0.013874,
-      "ret_20d": 0.049327,
-      "rsi14": 48.23,
-      "ma20": 47338.1258,
-      "ma50": 53519.2104,
-      "ann_vol": 0.5843,
+      "price": 47271.9414,
+      "ret_1d": -0.041588,
+      "ret_20d": -0.006935,
+      "rsi14": 42.82,
+      "ma20": 47325.5102,
+      "ma50": 53039.346,
+      "ann_vol": 0.5879,
       "high_52w": 86602.9141,
       "low_52w": 43018.3359,
       "ticker": "BTC-USD",
       "agents": {
         "decision": "SELL",
-        "confidence": 0.733,
-        "score": -0.433,
-        "suggested_weight": 0.186,
-        "summary": "Analyst consensus is mixed \u2013 the technical analyst recommends SELL while both fundamentals and sentiment analysts advise HOLD. Risk metrics breach limits (volatility 46.6%\u202f>\u202f40% \u2192 scale 0.86; max drawdown \u201355.6%\u202f>\u202f\u201350% \u2192 halve exposure), forcing a substantial reduction in position size. Accordingly, we cut exposure by roughly 57% and issue a firm SELL recommendation.",
+        "confidence": 0.747,
+        "score": -0.447,
+        "suggested_weight": 0.193,
+        "summary": "The technical analyst recommends a SELL, while both the fundamentals and sentiment analysts advise HOLD, resulting in a net bearish tilt. Risk metrics show volatility at 46\u202f% (exceeding the 40\u202f% cap, requiring a 0.87 scaling factor) and a deep drawdown of \u201355.6\u202f%, prompting a 50\u202f% reduction in exposure. Accordingly, we will execute a scaled\u2011down sell order to reduce the position by half, aligning with the overall SELL recommendation.",
         "llm": true
       }
     },
     {
-      "price": 1591.8,
-      "ret_1d": -0.001729,
-      "ret_20d": 0.098833,
-      "rsi14": 53.52,
-      "ma20": 1512.8185,
-      "ma50": 1595.1303,
-      "ann_vol": 0.5877,
+      "price": 1545.28,
+      "ret_1d": -0.032755,
+      "ret_20d": 0.060076,
+      "rsi14": 48.42,
+      "ma20": 1517.4877,
+      "ma50": 1585.8154,
+      "ann_vol": 0.5905,
       "high_52w": 2776.4683,
       "low_52w": 1327.8859,
       "ticker": "ETH-USD",
       "agents": {
         "decision": "SELL",
-        "confidence": 0.845,
-        "score": -0.545,
-        "suggested_weight": 0.228,
-        "summary": "The technical and sentiment analysts both recommend a SELL, while fundamentals remain neutral (HOLD). Risk metrics show volatility at 47.9% (exceeding the 40% cap, prompting a 0.83 scaling factor) and a deep drawdown of \u201360.4%, which forces a 50% reduction in exposure. Accordingly, the committee authorizes a full sell\u2011off of the position, applying the risk\u2011adjusted scaling before execution.",
+        "confidence": 0.731,
+        "score": -0.431,
+        "suggested_weight": 0.181,
+        "summary": "The technical analyst recommends a SELL, while both the fundamentals and sentiment analysts advise HOLD, and the risk manager flags volatility at 47.5% (exceeding the 40% cap) and a deep drawdown of \u201360.4%, prompting a 0.84 volatility scaling and a 50% exposure cut. After applying the volatility scaling and halving exposure to mitigate the severe drawdown risk, the net position remains over\u2011weight relative to risk tolerances. Accordingly, the committee votes to SELL the position.",
         "llm": true
       }
     },
@@ -237,7 +237,7 @@
         "confidence": 0.624,
         "score": -0.324,
         "suggested_weight": 0.162,
-        "summary": "The technical analyst\u2019s strong SELL signal, combined with a 35% maximum drawdown that triggers the risk\u2011manager\u2019s rule to halve exposure, outweighs the neutral fundamentals view and bullish sentiment. Given the elevated 25.5% volatility and a VaR95 of \u20133.23%, maintaining current position would breach our risk tolerance. Accordingly, we will reduce the position by 50% and execute a SELL order.",
+        "summary": "The technical analyst\u2019s strong sell signal, combined with a recent 35% maximum drawdown that triggers the risk\u2011manager\u2019s rule to halve exposure, outweighs the neutral fundamentals view and bullish sentiment. Given the elevated 25.5% volatility and a VaR95 of \u20133.23%, maintaining current positions would breach our risk tolerance. Accordingly, we will reduce the position by 50% and execute a sell order on the asset.",
         "llm": true
       }
     },
@@ -254,10 +254,10 @@
       "ticker": "TLT",
       "agents": {
         "decision": "HOLD",
-        "confidence": 0.424,
-        "score": -0.124,
-        "suggested_weight": 0.124,
-        "summary": "The technical and fundamentals teams both recommend a HOLD, while sentiment signals a SELL, resulting in a mixed but overall neutral outlook. Risk metrics remain comfortably within limits (vol\u202f10.8%, maxDD\u202f\u201112.5%, VaR95\u202f\u20111.18%), supporting a non\u2011aggressive stance. Accordingly, the committee will maintain the current position and hold the portfolio.",
+        "confidence": 0.3,
+        "score": 0.0,
+        "suggested_weight": 0.0,
+        "summary": "All three analysts\u2014technical, fundamentals, and sentiment\u2014concur on a HOLD recommendation, indicating no clear catalyst for position changes. Risk metrics remain comfortably within limits (volatility 10.8%, max drawdown -12.5%, VaR95 -1.18%). Accordingly, we maintain current allocations without adjustments.",
         "llm": true
       }
     },
@@ -277,7 +277,7 @@
         "confidence": 0.348,
         "score": -0.048,
         "suggested_weight": 0.048,
-        "summary": "The portfolio faces mixed signals: technical analysis recommends a sell, while both fundamentals and sentiment remain bullish. Risk metrics (25.7% volatility, \u201321.2% max drawdown, \u20133.26% VaR95) are comfortably within our limits. Given the divergent views but acceptable risk profile, we will hold the current position.",
+        "summary": "The portfolio remains unchanged (HOLD) despite a mixed technical signal, as strong fundamentals and positive market sentiment offset the downside bias. Risk metrics are comfortably within limits (vol\u202f25.7%, maxDD\u202f\u201121.2%, VaR95\u202f\u20113.26%), supporting the decision to stay the course. We will monitor technical indicators closely and be prepared to adjust if bearish momentum intensifies.",
         "llm": true
       }
     },
@@ -297,7 +297,7 @@
         "confidence": 0.35,
         "score": -0.05,
         "suggested_weight": 0.05,
-        "summary": "The technical analyst\u2019s bearish signal is offset by bullish fundamentals and sentiment, creating a mixed outlook for the position. Risk metrics remain comfortably within limits (vol\u202f21.1%, max\u202fDD\u202f\u201120.1%, VaR95\u202f\u20112.51%), supporting a neutral stance. Accordingly, we recommend holding the current allocation pending clearer directional cues.",
+        "summary": "Analyst consensus is mixed\u2014technical advises SELL while fundamentals and sentiment both recommend BUY. Risk metrics remain within limits (vol\u202f21.1%, maxDD\u202f\u201120.1%, VaR95\u202f\u20112.51%). Given the divergent views and acceptable risk profile, we will HOLD the position.",
         "llm": true
       }
     }
